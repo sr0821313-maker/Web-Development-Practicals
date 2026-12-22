@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Marks Calculator</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<main class="calculator">
+  <h1>Student Marks Calculator</h1>
+  <p>Enter marks out of 100 for five subjects.</p>
+  <form id="marksForm" novalidate>
+    <label for="studentName">Student name</label>
+    <input id="studentName" type="text" placeholder="Enter student name" required>
+    <div class="subjects">
+      <label>English <input class="mark" type="number" min="0" max="100" step="1" required></label>
+      <label>Mathematics <input class="mark" type="number" min="0" max="100" step="1" required></label>
+      <label>Physics <input class="mark" type="number" min="0" max="100" step="1" required></label>
+      <label>Chemistry <input class="mark" type="number" min="0" max="100" step="1" required></label>
+      <label>Computer Science <input class="mark" type="number" min="0" max="100" step="1" required></label>
+    </div>
+    <button type="submit">Calculate Result</button>
+  </form>
+  <p id="message" class="message" role="alert"></p>
+  <section id="result" class="result" aria-live="polite" hidden>
+    <h2>Result</h2>
+    <p id="resultName"></p><p id="total"></p><p id="percentage"></p><p id="grade"></p>
+  </section>
+</main>
+</body>
+</html>
